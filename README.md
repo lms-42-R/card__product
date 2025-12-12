@@ -1,18 +1,5 @@
-Проект react компонентов - начало
+Карточка продукта.
 
-Cтруктура проекта
+Это 1ый компонет React. Сейчас он находится в разработке...
 
-project_components/
-├── node_modules
-├── public/
-│   └── index.html (шаблон)
-├── src/
-│   ├── index.js (точка входа)
-│   ├── App.js (главный компонент)
-│   └── styles/
-│       └── app.css (стили)
-├── webpack.config.js
-├── .babelrc
-├── package.json
-└── README.md
 
